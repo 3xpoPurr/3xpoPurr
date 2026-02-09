@@ -29,4 +29,7 @@
 , 💭 = Talkative
 
 
+<img width="480" height="480" alt="image0 (3)" src="https://github.com/user-attachments/assets/6b207f35-8c07-42eb-8a84-a537e8a4e7c4" />
+
+
 </div>
