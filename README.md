@@ -10,7 +10,9 @@
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/527489b4-3212-4fa2-bd43-5cf81052441f" />
 
 
-<img width="330" height="330" alt="0b3e3cffd9b9e0d9fff70f54c104657e-removebg-preview" src="https://github.com/user-attachments/assets/7000ace2-adfa-4e42-98dd-30df626a1afb" />
+![50d0d197](https://github.com/user-attachments/assets/3a1c7268-6aed-4dc3-9d6f-ce5741bbf4f3)
+
+
 # General Intro + Info !
 
 
