@@ -10,7 +10,7 @@
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/527489b4-3212-4fa2-bd43-5cf81052441f" />
 
 
-# General Intro + Info !
-
-
 </div>
+
+
+# General Intro + Info !
