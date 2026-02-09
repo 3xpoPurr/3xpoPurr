@@ -12,5 +12,7 @@
 
 </div>
 
-
+<img width="500" height="500" alt="0b3e3cffd9b9e0d9fff70f54c104657e-removebg-preview" src="https://github.com/user-attachments/assets/7000ace2-adfa-4e42-98dd-30df626a1afb" />
 # General Intro + Info !
+<img width="500" height="500" alt="66e58f92acadcf3e6f92dd0ba082f56a-removebg-preview" src="https://github.com/user-attachments/assets/54fb80e4-d533-46cd-bea2-81768dc7997c" />
+
