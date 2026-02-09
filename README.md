@@ -16,4 +16,9 @@
 ![50d0d197](https://github.com/user-attachments/assets/3a1c7268-6aed-4dc3-9d6f-ce5741bbf4f3)
 
 
+[🎀](https://3xpopurr.straw.page/)
+, [💝](https://pronouns.cc/@3xpoPurr)
+, [🍧](https://en.pronouns.page/@3xpoPurr)
+
+
 </div>
