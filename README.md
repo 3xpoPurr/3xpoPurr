@@ -21,4 +21,10 @@
 , [🍧](https://en.pronouns.page/@3xpoPurr)
 
 
+🌙 = AFK / Doing Something NEAR device
+, ⛔ = Not in a talkative mood / busy
+, 🟢 = At devie and online / somewhat chatty
+, 💭 = Talkative
+
+
 </div>
